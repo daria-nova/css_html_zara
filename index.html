@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Осенняя коллекция ZARA FALL 4 U, информация о товарах, материалах и расписании скидок.">
+  <meta name="theme-color" content="#7620a8">
+  <title>Магазин одежды ZARA — осенняя коллекция</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header" id="top">
+    <a class="visually-hidden" href="#content">Перейти к основному содержанию</a>
+    <h1>Осенняя коллекция «ZARA FALL 4 U»</h1>
+    <nav class="menu" aria-label="Разделы сайта">
+      <ul class="menu__list">
+        <li class="menu__item"><a class="menu__link" href="#sale">Распродажа</a></li>
+        <li class="menu__item"><a class="menu__link" href="#materials">Материалы</a></li>
+        <li class="menu__item"><a class="menu__link" href="schedule.html">Расписание скидок</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="content">
+    <p class="lead">Вы всегда можете обратиться в службу поддержки ZARA. Следите за обновлениями: информация о предложениях может меняться.</p>
+
+    <section class="faq" aria-labelledby="faq-title">
+      <h2 class="faq__title" id="faq-title">Частые вопросы</h2>
+      <details name="faq" open>
+        <summary>Как можно вернуть товар?</summary>
+        <p>Для этого нужно оформить заявку и сохранить документ, подтверждающий покупку.</p>
+      </details>
+      <details name="faq">
+        <summary>Что делать, если карта клиента заблокирована?</summary>
+        <p>Обратитесь в службу поддержки или проверьте доступность карты в личном кабинете.</p>
+      </details>
+      <details name="faq">
+        <summary>Куда можно потратить накопленные баллы?</summary>
+        <p>Баллы можно обменять на скидочные купоны, если такая возможность доступна в программе лояльности.</p>
+      </details>
+    </section>
+
+    <section aria-labelledby="feedback-title">
+      <h2 id="feedback-title">Обратная связь</h2>
+      <form class="form" action="https://example.org/signup" method="post">
+        <label class="form__field" for="email">
+          Электронная почта (обязательное поле)
+          <input class="form__input" type="email" id="email" name="email" autocomplete="email" required>
+        </label>
+
+        <label class="form__field" for="name">
+          Имя (обязательное поле)
+          <input class="form__input" type="text" id="name" name="name" autocomplete="name" required>
+        </label>
+
+        <label class="form__field" for="password">
+          Пароль (не более 20 символов)
+          <input class="form__input" type="password" id="password" name="password" maxlength="20" autocomplete="new-password">
+        </label>
+
+        <label class="form__field" for="phone">
+          Телефон в формате +7XXXXXXXXXX
+          <input class="form__input" type="tel" id="phone" name="phone" inputmode="tel" pattern="\+7[0-9]{10}" title="Введите +7 и десять цифр без пробелов">
+        </label>
+
+        <label class="form__field" for="comment">
+          Комментарий
+          <textarea class="form__textarea" id="comment" name="comment" maxlength="300"></textarea>
+        </label>
+
+        <label class="form__field" for="date">
+          Дата обращения
+          <input class="form__input" type="date" id="date" name="date">
+        </label>
+
+        <label class="form__field" for="topic">
+          Причина обращения
+          <select class="form__select" id="topic" name="topic">
+            <option value="question">Вопрос</option>
+            <option value="suggestion">Предложение</option>
+            <option value="complaint">Жалоба</option>
+          </select>
+        </label>
+
+        <fieldset class="form__fieldset">
+          <legend>Способ получения заказа</legend>
+          <label class="form__choice" for="pickup">
+            <input type="radio" id="pickup" name="pickuptype" value="pickup">
+            Самовывоз
+          </label>
+          <label class="form__choice" for="courier">
+            <input type="radio" id="courier" name="pickuptype" value="courier">
+            Курьер
+          </label>
+        </fieldset>
+
+        <label class="form__field" for="delivery">
+          Служба доставки
+          <input class="form__input" type="text" id="delivery" name="delivery" list="delivery-list">
+          <datalist id="delivery-list">
+            <option value="СДЭК"></option>
+            <option value="Яндекс Доставка"></option>
+            <option value="Почта России"></option>
+          </datalist>
+        </label>
+
+        <label class="form__choice" for="consent">
+          <input type="checkbox" id="consent" name="consent" required>
+          Согласен(сна) на обработку персональных данных
+        </label>
+
+        <label class="form__choice" for="notifications">
+          <input type="checkbox" id="notifications" name="notifications" role="switch" checked>
+          Получать уведомления
+        </label>
+
+        <div class="form__actions">
+          <button class="button" type="submit">Отправить</button>
+          <button class="button button--secondary" type="reset">Очистить форму</button>
+        </div>
+      </form>
+    </section>
+
+    <section id="materials" aria-labelledby="materials-title">
+      <h2 id="materials-title">Натуральные материалы</h2>
+      <p>Некоторые модели изготовлены из натурального <abbr title="Хлопчатобумажная ткань">хлопка</abbr>.</p>
+      <p>Описание моделей на английском: <span lang="en">Oversized fit hoodie</span>.</p>
+      <p>Производитель одежды: <span translate="no">Passion 4 Fashion</span>.</p>
+      <p class="note">Старт продаж новой коллекции: <time datetime="2026-11-11T00:00">11 ноября в 00:00</time>.</p>
+      <p>Ознакомиться с ассортиментом можно на <a href="https://www.zara.com/" hreflang="en" target="_blank" rel="noopener noreferrer">официальном сайте ZARA</a>.</p>
+      <figure>
+        <img src="https://images.unsplash.com/photo-1445205170230-053b83016050?auto=format&amp;fit=crop&amp;w=960&amp;q=80" width="960" height="540" alt="Одежда на рейлах в магазине" loading="lazy">
+        <figcaption>Подборка одежды из коллекции</figcaption>
+      </figure>
+    </section>
+
+    <section id="sale" aria-labelledby="sale-title">
+      <h2 id="sale-title">Распродажа мужских футболок</h2>
+      <p>Новые модели уже доступны для заказа. Уточняйте наличие размеров у консультантов.</p>
+      <img class="content-image" src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&amp;fit=crop&amp;w=960&amp;q=80" width="960" height="720" alt="Сложенные однотонные футболки" loading="lazy">
+      <h3>В наличии разные размеры</h3>
+      <p>Информация о наличии и стоимости может меняться.</p>
+      <p><a href="schedule.html">Посмотреть полное расписание скидок</a>.</p>
+    </section>
+
+    <section aria-labelledby="rules-title">
+      <h2 id="rules-title">Правила магазина</h2>
+      <p>Заходить в примерочные с едой и напитками <strong>запрещено</strong>.</p>
+      <p>За один раз можно взять до <em>7</em> вещей.</p>
+      <blockquote>
+        <p>«Вы помогаете нам становиться лучше!» Спасибо, что поддерживаете чистоту в примерочных.</p>
+      </blockquote>
+      <p>Директор магазина — Елена Воронина.</p>
+      <p>Скидки могут распространяться на:</p>
+      <ul class="product-list">
+        <li>Верхнюю одежду: пальто и жилеты</li>
+        <li>Джинсы</li>
+        <li>Детскую одежду</li>
+        <li>Товары из прошлых коллекций</li>
+      </ul>
+      <p>Как оформить карту лояльности:</p>
+      <ol class="steps">
+        <li>Зарегистрироваться с помощью номера телефона.</li>
+        <li>Получить СМС-код.</li>
+        <li>Заполнить личные данные.</li>
+      </ol>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <aside class="sidenote">
+      <p>Короткое уточнение: условия акций и наличие товаров рекомендуется проверять перед посещением магазина.</p>
+    </aside>
+    <p><a href="mailto:zara@example.com">Написать нам: zara@example.com</a></p>
+    <p><a href="tel:+79264863076">Позвонить: +7 926 486-30-76</a></p>
+    <p><a href="schedule.html">Расписание скидок</a></p>
+    <p><a href="https://play.google.com/" target="_blank" rel="noopener noreferrer">Google Play — приложения</a></p>
+  </footer>
+
+  <a class="to-top" href="#top" aria-label="Вернуться к началу страницы">Наверх</a>
+</body>
+</html>
