@@ -612,5 +612,21 @@
     main {
       padding-block: 0;
     }
+ 
+  @layer components {
+   @media (prefers-color-scheme: dark) {
+    a:visited {
+      color: #E580FF;
+    }
+
+    a:active {
+      color: #F2B8FF;
+    }
+
+    @media (hover: hover) {
+      a:hover {
+        color: #F2B8FF;
+      }
+    }
   }
 }
