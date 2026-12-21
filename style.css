@@ -219,6 +219,7 @@
     padding: var(--space-m) var(--page-gutter);
     background: linear-gradient(180deg, var(--color-surface), var(--color-bg));
   }
+}
 
   .menu__list {
     display: flex;
