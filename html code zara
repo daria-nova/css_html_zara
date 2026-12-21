@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <link rel="stylesheet" href="style.css">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Магазин одежды ZARA</title>
+    <meta name="description" content="Расписание скидок ЧЁРНОЙ ПЯТНИЦЫ. Следите за обновлениями, информация может меняться">
+    <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+    <meta name="theme-color" content="#CD5C5C">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js.app.js" defer></script>
+    <meta property="og:title" content="Магазин одежды ZARA">
+    <meta property="og:description" content="Самые выгодные предложения только в нашем магазине!">
+  <body>
+    <header>
+      <a class="visually-hidden" href="#content">Перейти к основному содержанию</a>
+      <h1>Осенняя коллекция "ZARA FALL 4 U"</h1>
+      <nav class="menu" aria-label="Разделы страницы">
+        <ul class="menu__list">
+          <li class="menu__item"><a class="menu__link menu__link--current" href="#sale" aria-current="page">Летняя распродажа</a></li>
+          <li class="menu__item"><a class="menu__link menu__link--active" href="#materials">Натуральные материалы</a></li>
+        </ul>
+       </nav>
+      </header>
+    
+  <main id="content">
+    <p class="lead">Вы всегда можете обратиться в службу поддержки ZARA.</p>
+    <section>
+      <h2 class="faq__title">Частые вопросы</h2>
+      <details name="faq" open>
+        <summary>Как можно вернуть товар? <span aria-hidden="true">*</span></summary>
+        <p>Для этого нужно оформить заявку.</p>
+      </details>
+      
+      <details name="faq">
+        <summary>Что делать, если карта клиента заблокирована?</summary>
+        <p>Вы можете перевыпустить карту в личном кабинете ZARA CLIENT.</p>
+      </details>
+      
+      <details name="faq">
+        <summary>Куда можно потратить накопленные баллы?</summary>
+        <p>Баллы можно потратить на получение скидочных купонов.</p>
+      </details>
+     </section>
+     
+      <section>
+        <h2>Обратная связь</h2>
+        <form action="https://example.org/signup" method="post">
+          <label for="email">Электронная почта (обязательное поле)</label>
+          <input type="email" id="email" name="email" required>
+          
+          <label for="name">Имя (обязательное поле)</label>
+          <input type="text" id="name" name="name" required>
+          
+          <label for="password">Пароль (не более 20 символов)</label>
+          <textarea id="password" name="password" maxlength="20"></textarea>
+          
+          <label for="phone">Телефон в формате +7XXXXXXXXXX</label>
+          <input type="tel" id="phone" name="phone" pattern="\+7[0-9]{10}" title="Знак + и 11 цифр без пробелов">"
+          
+          <label for="comment">Комментарий</label>
+          <input type="text" id="comment" name="comment" maxlength="30">
+          
+          <label for="date">Дата</label>
+          <input type="date" id="date" name="date" min="2026-10-15">
+          
+          <label for="topic">Причина обращения</label>
+          <select id="topic" name="topic">
+            <option value="question">Вопрос</option>
+            <option value="sugg">Предложение</option>
+            <option value="comp">Жалоба</option>
+          </select>
+          
+          <fieldset>
+            <legend>Способ получения</legend>
+            
+            <input type="radio" id="pickup" name="pickuptype" value="pickup">
+            <label for="pickup">Самовызов</label>
+            
+            <input type="radio" id="postman" name="pickuptype" value="postman">
+            <label for="postman">Курьер</label>
+           </fieldset>
+          
+          <label for="delivery">Доставка</label>
+          <input type="text" id="delivery" name="deliverye" list="deliverylist">
+          <datalist id="deliverylist">
+            <option value="СДЭК"></option>
+            <option value="Яндекс Доставка"></option>
+            <option value="Авито"></option>
+          </datalist>
+          
+          
+         <form>
+          <button type="submit">Отправить</button>
+          <button type="reset" aria-disabled="true">Очистить форму</button>
+          
+          <label class="field field--checkbox">
+            <input type="checkbox" name="consent" required>
+            <span>Согласен(сна) на обработку персональных данных</span>
+          </label>
+          
+          <label class="field field--switch">
+            <input type="checkbox" name="notifications" role="switch" checked>
+            <span>Уведомления</span>
+          </label>
+            
+          <button type="submit">Подтвердить</button>
+       </form>
+      </section>
+      
+      <section>
+        <h2>Материалы</h2>
+        <p>Наша одежда сделана из натурального <abbr title="Хлопчатобумажная ткань">хлопка</abbr>.</p>
+        <p>Описание моделей на английском: <span lang="en">Oversized fit hoodie</span>.</p>
+        <p>Производитель одежды: <span translate="no">Passion 4 Fashion</span>.</p>
+        <p class="note">Старт продаж новой коллекции: <time datetime="2026-11-11T00:00">11 ноября в 00:00</time>
+        <p>Ознакомиться с правилами возврата можно на этом сайте: <a href="https://www.zara.com" hreflang="en">Zara Store Guide</a></p>
+      </section>
+      
+      <picture>
+        <source
+         media="(min-width: 40rem)"
+         type="image/webp"
+         srcset="https://images.pexels.com/photos/1884581/pexels-photo-1884581.jpeg?w=960"
+         width="960"
+         height="540"
+       >
+      <source
+       media="(min-width: 40rem)"
+       srcset="
+        https://images.unsplash.com/photo-1445205170230-053b83016050?w=480 480w,
+        https://images.unsplash.com/photo-1445205170230-053b83016050?w=960 960w,
+        https://images.unsplash.com/photo-1445205170230-053b83016050?w=1440 1440w,
+       "
+       sizes="(min-width: 40rem) 100vw, 100vw"
+       width="1440"
+       height="810"
+      >
+      <img
+       src="https://images.unsplash.com/photo-1483985988355-763728e1935b?w=800&h=800&fit=crop"
+       width="800"
+       height="800"
+       alt="Коллекция одежды ZARA"
+       decoding="async"
+      >
+     </picture>
+       
+     <input
+      class="form__input"
+      type="tel"
+      name="phone"
+      placeholder="+7(000) 00-00-00"
+     >
+      
+      <section>
+        <h2 id="sale">Мужские футболки</h2>
+        <p class="sale-text">Новые модели уже доступны для заказа</p>
+        <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=800&q=80" alt="Одежда на вешалке" width="500" height="500">
+        <h3>В наличии все размеры</h3>
+        <p>Информация может меняться. Уточните у персонала</p>
+    
+        <figure>
+         <img src="https://images.unsplash.com/photo-1445205170230-053b83016050?auto=format&fit=crop&w=800&q=80" width="300" height="100" alt="Одежда" loading="lazy">
+         <figcaption>Наши консультанты всегда готовы вам помочь</figcaption>
+        </figure>
+      </section>
+      
+     <section>
+       <table>
+        <caption>Расписание осенних скидок</caption>
+         <thead>
+          <tr>
+           <th scope="col">День</th>
+           <th scope="col">Время</th>
+           <th scope="col">Формат</th>
+          </tr>
+         </thead>
+         <tbody>
+           <tr>
+             <th scope="row">Понедельник</th>
+             <td>00:00-23:59</td>
+             <td>Доступно в приложении</td>
+           </tr>
+         <tr>
+           <th scope="row">Среда</th>
+           <td>00:00-23:59</td>
+           <td>Доступно в приложении</td>
+         </tr>
+         <tr>
+            <th scope="row">Пятница</th>
+            <td>00:00-23:59</td>
+            <td>Доступно в приложении</td>
+         </tr>
+        </tbody>
+       </table>
+     </section>
+
+   <section>
+    <h2 id="materials">Вся одежда сделана из натуральных материалов</h2>
+    <p>Смотрите марку качества на бирке</p>
+    
+    <video src="pexels.com/video/woman-taking-pictures-of-clothes-7667424" width="900" height="500" controls>
+      <Нажмите, если видео не загружается. <a href="assets/media/lingua.mp4">Перейдите в стороннее приложение</a></p>
+    </video>
+    
+    <audio src="assets/media/chime.mp3" controls>
+      <p>Нажмите, если не воспроизводится аудио <a href="assets/media/chime.mp3">Перейдите в сторонее приложение</a></p>
+    </audio>
+
+    <p>Ознакомьтесь с правилами. <strong class="strong-text">Заходить в примерочные с едой и напитками ЗАПРЕЩЕНО</strong></p>
+    <p>За один раз можно взять до <em>7</em> вещей</p>
+    <p>Не забудьте оставить отзыв: <q>Вы помогаете нам становиться лучше!</q>.</p>
+    
+    <blockquote>
+      <p>Спасибо, что поддерживаете чистоту в примерочных</p>
+    </blockquote>
+    <p>Директор магазина Елена Воронина</p>
+
+    <p>Скидки распространяются на:</p>
+    <ul>
+      <li>верхнюю одежду
+        <ul>
+          <li>пальто и жилеты</li>
+          <li>джинсы</li>
+        </ul>
+      </li>
+      <li>детскую одежду</li>
+      <li>товары из прошлых коллекций</li>
+    </ul>
+    
+    <video width="400" height="600" controls>
+      <source src="assets/media/lingua.webm" type="video/webm">
+      <source src="assets/media/lingua.mp4" type="video/mp4">
+      <track src="assets/media/lingua.ru.vtt" kind="subtitles" srclang="ru" label="Русский" default>
+      <track src="assets/media/lingua.en.vtt" kind="subtitles" srclang="en" label="English">
+    </video>
+
+    <p>Как оформить карту лояльности:</p>
+    <ol>
+      <li>Зарегистрироваться с помощью номера телефона</li>
+      <li>Получить СМС код</li>
+      <li>Заполнить личные данные</li>
+    </ol>
+    
+    <p><a href="zara.com">Официальный сайт магазина</a></p>
+    
+    <p><a href="#sale">Распродажа летней коллекции</a></p>
+    <h2 id="sale">Летняя распродажа</h2>
+    
+    <iframe src="assets/embed/schedule.html"
+     title="Дни распродаж"
+     width="400" height="500"
+     loading="lazy"
+     sandbox>
+    </iframe>
+    <p><a href="assets/embed/schedule.html" target="_blank">Открыть календарь распродаж в новой вкладке</a></p>
+    
+    <a href="https://play.google.com" target="_blank" rel="noopener noreferrer">
+      Скачать официальное приложение Zara (откроется в новой вкладке)
+    </a>
+   </section>
+</main>
+
+<footer>
+    <aside class="sidenote">
+      <p>Заметка на поле: короткое уточнение, которое не прерывает основной текст.
+        Абзац раздела обтекает её, поэтому заметка читается вместе с текстом,
+        а не вместо него.</p>
+    </aside>
+    <p><a href="mailto:zara@official.com">zara@official.com</a></p>
+    <p><a href="tel:+79264863076">+7 926 486-30-76</a></p>
+    <p><a href="sizes.pdf" download>Таблица размеров, PDF, 120 КБ</a></p>
+</footer>
+<a class="to-top" href="#content">Наверх</a>
+  </body>
+</html>
